@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<iq:manifest xmlns:iq="http://www.garmin.com/xml/connectiq" version="3">
+  <iq:application id="a3f9c2d14b8e4f60a1c7d2e5f0b93a6c" type="watch-app"
+                  name="@Strings.AppName" entry="VoidLogApp"
+                  launcherIcon="@Drawables.LauncherIcon" minApiLevel="3.3.0">
+    <iq:products>
+      <iq:product id="instinct3solar45mm"/>
+    </iq:products>
+    <iq:permissions>
+      <iq:uses-permission id="Communications"/>
+    </iq:permissions>
+    <iq:languages>
+      <iq:language>eng</iq:language>
+    </iq:languages>
+    <iq:barrels/>
+  </iq:application>
+</iq:manifest>

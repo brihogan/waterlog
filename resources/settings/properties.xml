@@ -1,0 +1,5 @@
+<properties>
+  <!-- Default sync endpoint. Editable from Garmin Connect (or Garmin Express)
+       without rebuilding; see resources/settings/settings.xml. -->
+  <property id="syncUrl" type="string"></property>
+</properties>

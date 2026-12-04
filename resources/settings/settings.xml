@@ -1,0 +1,5 @@
+<settings>
+  <setting propertyKey="@Properties.syncUrl" title="@Strings.SettingSyncUrl">
+    <settingConfig type="alphaNumeric" />
+  </setting>
+</settings>
